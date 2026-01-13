@@ -1,0 +1,15 @@
+{
+    "base_url": "https://emrtds.nepalpassport.gov.np/",
+    "passport_type": "PP",
+    "notification_email": "rajanpoudel.np@gmail.com",
+    "ntfy_topic": "nepal-passport-rajan",
+    "check_interval_seconds": 5,
+    "location": {
+        "country": "Nepal",
+        "province": "Bagmati",
+        "district": "Makawanpur",
+        "location": "Makawanpur"
+    },
+    "browser": "chrome",
+    "headless": true
+}
